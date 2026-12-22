@@ -1,0 +1,8 @@
+streamlit
+opencv-contrib-python==4.10.0.84
+numpy
+pandas
+matplotlib
+seaborn
+scikit-image
+Pillow
